@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Shapes</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #dfe9f3, #ffffff);
+      margin: 0;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #2c3e50;
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 40px;
+      justify-items: center;
+    }
+
+    .shape-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 160px;
+    }
+
+    .shape-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .shape {
+      margin: 0 auto 15px;
+    }
+
+    .label {
+      font-weight: 600;
+      color: #34495e;
+    }
+
+    /* SHAPES */
+
+    .square {
+      width: 80px;
+      height: 80px;
+      background: #9c6cea;
+    }
+
+    .rectangle {
+      width: 120px;
+      height: 70px;
+      background: #ea6ce6;
+    }
+
+    .circle {
+      width: 80px;
+      height: 80px;
+      background:#6cea9a;
+      border-radius: 50%;
+    }
+
+    .oval {
+      width: 120px;
+      height: 70px;
+      background: #ea6c6c;
+      border-radius: 50%;
+    }
+
+    .triangle {
+      width: 0;
+      height: 0;
+      border-left: 40px solid transparent;
+      border-right: 40px solid transparent;
+      border-bottom: 80px solid #e74c3c;
+    }
+
+    /* Star */
+    .star {
+      position: relative;
+      display: block;
+      margin: 20px auto;
+      color: #f1c40f;
+      width: 0px;
+      height: 0px;
+      border-right: 50px solid transparent;
+      border-bottom: 35px solid #f1c40f;
+      border-left: 50px solid transparent;
+      transform: rotate(35deg);
+    }
+    .star:before {
+      border-bottom: 40px solid #f1c40f;
+      border-left: 15px solid transparent;
+      border-right: 15px solid transparent;
+      position: absolute;
+      height: 0;
+      width: 0;
+      top: -22px;
+      left: -33px;
+      content: '';
+      transform: rotate(-35deg);
+    }
+    .star:after {
+      position: absolute;
+      top: 2px;
+      left: -53px;
+      width: 0px;
+      height: 0px;
+      border-right: 50px solid transparent;
+      border-bottom: 35px solid #f1c40f;
+      border-left: 50px solid transparent;
+      transform: rotate(-70deg);
+      content: '';
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Shapes</h1>
+  <div class="container">
+    <div class="shape-card">
+      <div class="shape square"></div>
+      <div class="label">Square</div>
+    </div>
+    <div class="shape-card">
+      <div class="shape rectangle"></div>
+      <div class="label">Rectangle</div>
+    </div>
+    <div class="shape-card">
+      <div class="shape circle"></div>
+      <div class="label">Circle</div>
+    </div>
+    <div class="shape-card">
+      <div class="shape oval"></div>
+      <div class="label">Oval</div>
+    </div>
+    <div class="shape-card">
+      <div class="shape triangle"></div>
+      <div class="label">Triangle</div>
+    </div>
+    <div class="shape-card">
+      <div class="shape star"></div>
+      <div class="label">Star</div>
+    </div>
+  </div>
+</body>
+</html>
